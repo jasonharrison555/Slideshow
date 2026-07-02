@@ -1,0 +1,94 @@
+.bateman-slider {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  height: 500px;
+  margin: 40px auto 15px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.bateman-track {
+    display: flex;
+    height: 100%;
+    transition: transform 1.4s cubic-bezier(.34,1.56,.64,1);
+    gap: 20px;
+}
+
+img {
+    border-radius: 14px;
+}
+
+.bateman-slide {
+  min-width: 100%;
+  height: 100%;
+}
+
+.bateman-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* arrows */
+.bateman-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+
+    background: rgba(0,0,0,.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    transition: background 0.3s ease, transform 0.2s ease;
+
+
+}
+
+.bateman-arrow:hover {
+    background: #00c0f3;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.bateman-prev {
+  left: 20px;
+}
+
+.bateman-next {
+  right: 20px;
+}
+
+/* dots */
+.bateman-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.bateman-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.bateman-dot.active {
+  background: #00bff3;
+}
